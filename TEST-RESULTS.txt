@@ -1,0 +1,116 @@
+
+> nepalwood-exhibitor-connect@4.0.0 test
+> node --test scripts/*.test.mjs
+
+TAP version 13
+# Subtest: manual topics and source labels present
+ok 1 - manual topics and source labels present
+  ---
+  duration_ms: 0.690007
+  type: 'test'
+  ...
+# Subtest: hotel and freight contacts retained
+ok 2 - hotel and freight contacts retained
+  ---
+  duration_ms: 1.005412
+  type: 'test'
+  ...
+# Subtest: master contains every individual report
+ok 3 - master contains every individual report
+  ---
+  duration_ms: 2.254603
+  type: 'test'
+  ...
+# Subtest: power costs and generator
+ok 4 - power costs and generator
+  ---
+  duration_ms: 0.124314
+  type: 'test'
+  ...
+# Subtest: furniture quantities and cost
+ok 5 - furniture quantities and cost
+  ---
+  duration_ms: 0.161378
+  type: 'test'
+  ...
+# Subtest: scheme filters
+ok 6 - scheme filters
+  ---
+  duration_ms: 0.148159
+  type: 'test'
+  ...
+# Subtest: empty reports retain headers and columns align
+ok 7 - empty reports retain headers and columns align
+  ---
+  duration_ms: 0.364678
+  type: 'test'
+  ...
+# Subtest: shell no extras ready
+ok 8 - shell no extras ready
+  ---
+  duration_ms: 1.184736
+  type: 'test'
+  ...
+# Subtest: bare requires design and power
+ok 9 - bare requires design and power
+  ---
+  duration_ms: 0.177422
+  type: 'test'
+  ...
+# Subtest: price
+ok 10 - price
+  ---
+  duration_ms: 0.16244
+  type: 'test'
+  ...
+# Subtest: negative rejected
+ok 11 - negative rejected
+  ---
+  duration_ms: 0.238462
+  type: 'test'
+  ...
+# Subtest: no extras clears old order
+ok 12 - no extras clears old order
+  ---
+  duration_ms: 0.185513
+  type: 'test'
+  ...
+# Subtest: password
+ok 13 - password
+  ---
+  duration_ms: 154.298178
+  type: 'test'
+  ...
+# Subtest: email-only onboarding flags missing profile and stall
+ok 14 - email-only onboarding flags missing profile and stall
+  ---
+  duration_ms: 0.453869
+  type: 'test'
+  ...
+# Subtest: async credentials remain compatible with existing hashes
+ok 15 - async credentials remain compatible with existing hashes
+  ---
+  duration_ms: 269.040684
+  type: 'test'
+  ...
+# Subtest: invalid declarations and phases rejected
+ok 16 - invalid declarations and phases rejected
+  ---
+  duration_ms: 1.196844
+  type: 'test'
+  ...
+# Subtest: declining previously selected power and branding clears costs
+ok 17 - declining previously selected power and branding clears costs
+  ---
+  duration_ms: 0.431897
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 382.571414

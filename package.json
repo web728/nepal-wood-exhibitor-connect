@@ -1,0 +1,21 @@
+{
+  "name": "nepalwood-exhibitor-connect",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test scripts/*.test.mjs",
+    "seed": "node --env-file=.env.local scripts/seed.mjs"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "mongodb": "^6.17.0",
+    "nodemailer": "^7.0.0",
+    "exceljs": "^4.4.0"
+  }
+}

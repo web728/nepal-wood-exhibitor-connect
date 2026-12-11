@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {hashAsync,verifyAsync,hash,verify} from '../lib/auth.mjs';import {clean,total} from '../lib/rules.mjs';
+test('async credentials remain compatible with existing hashes',async()=>{const p='unique-test-password';assert.equal(await verifyAsync(p,hash(p)),true);const h=await hashAsync(p);assert.equal(verify(p,h),true);assert.equal(await verifyAsync('wrong',h),false)});
+test('invalid declarations and phases rejected',()=>{assert.throws(()=>clean({extraChoice:'maybe'}),/Invalid declaration/);assert.throws(()=>clean({phase:'unknown'}),/Invalid phase/)});
+test('declining previously selected power and branding clears costs',()=>{const r=clean({powerChoice:'no',build:3,show:4,generator:1,brandChoice:'no',branding:[2]});assert.equal(total(r),0)});
